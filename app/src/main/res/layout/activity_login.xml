@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Back Button -->
+        <TextView
+            android:id="@+id/tvBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="‹"
+            android:textSize="36sp"
+            android:textColor="@color/navy_primary"
+            android:padding="4dp"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <!-- UniStay Logo -->
+        <ImageView
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="12dp"
+            android:src="@drawable/unistay_logo"
+            android:scaleType="fitCenter"
+            android:contentDescription="UniStay Logo" />
+
+        <!-- Portal Title -->
+        <TextView
+            android:id="@+id/tvPortal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="STUDENT PORTAL"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/navy_primary"
+            android:gravity="center"
+            android:letterSpacing="0.08" />
+
+        <!-- Management Subtitle -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="UNISTAY ACCOMMODATION MANAGEMENT"
+            android:textSize="11sp"
+            android:textColor="@color/grey_text"
+            android:gravity="center"
+            android:layout_marginTop="6dp"
+            android:letterSpacing="0.08" />
+
+        <!-- Welcome Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome Back!"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="@color/dark_text"
+            android:gravity="center"
+            android:layout_marginTop="35dp" />
+
+        <!-- Role Description -->
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Find your perfect place to stay"
+            android:textSize="14sp"
+            android:textColor="@color/grey_text"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="28dp" />
+
+        <!-- Email Label -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Email Address"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/dark_text"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Email Input -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="@drawable/input_background"
+            android:hint="Enter your email address"
+            android:inputType="textEmailAddress"
+            android:textSize="14sp"
+            android:textColor="@color/dark_text"
+            android:padding="14dp"
+            android:singleLine="true" />
+
+        <!-- Password Label -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Password"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/dark_text"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Password Input -->
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="@drawable/input_background"
+            android:hint="Enter your password"
+            android:inputType="textPassword"
+            android:textSize="14sp"
+            android:textColor="@color/dark_text"
+            android:padding="14dp"
+            android:singleLine="true" />
+
+        <!-- Show Password -->
+        <CheckBox
+            android:id="@+id/cbShowPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Show Password"
+            android:textSize="13sp"
+            android:textColor="@color/grey_text"
+            android:layout_marginTop="8dp" />
+
+        <!-- Forgot Password -->
+        <TextView
+            android:id="@+id/tvForgotPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Forgot Password?"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="@color/navy_secondary"
+            android:layout_gravity="end"
+            android:layout_marginTop="8dp"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <!-- Continue Button -->
+        <Button
+            android:id="@+id/btnContinue"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="CONTINUE"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/navy_primary"
+            android:layout_marginTop="28dp" />
+
+        <!-- Register Link -->
+        <TextView
+            android:id="@+id/tvRegister"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Don't have an account? Register Now"
+            android:textSize="14sp"
+            android:textColor="@color/navy_secondary"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:padding="8dp"
+            android:clickable="true"
+            android:focusable="true" />
+
+    </LinearLayout>
+
+</ScrollView>
